@@ -28,7 +28,7 @@ class BearingLoadBCMarc(SimScaleModel):
         validation_alias="coordinateSystem",
         serialization_alias="coordinateSystem",
         default=None,
-        description="The coordinate system in which the vector components are expressed. Select from the available local coordinate systems or create a new one (defaults to Global).Global — Vector components are defined along the global x, y, and z axes.Add new — Creates a new local coordinate system. The following types are available:Cartesian — Vector components are defined along the local e1, e2, and e3 axes.Cylindrical — Vector components are defined as radial (ur), tangential (uΦ), and axial (uz).",
+        description="The coordinate system in which the vector components are expressed. Select from the available local coordinate systems or create a new one (defaults to Global).Global — Vector components are defined along the global x, y, and z axes.Add new — Creates a new Cartesian local coordinate system. Vector components are defined along the local e1, e2, and e3 axes.",
     )
     force: DimensionalVectorFunctionWithLCS_Force | None = Field(default=None)
     activate_load_steps: bool | None = Field(

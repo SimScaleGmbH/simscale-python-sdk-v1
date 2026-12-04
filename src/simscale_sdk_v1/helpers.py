@@ -97,12 +97,12 @@ class SimScaleHelpers:
         content_type: str = "application/octet-stream",
         chunk_size: int = _DEFAULT_UPLOAD_SESSION_CHUNK_SIZE,
     ) -> models.DataId:
-        """Upload a file to data-repository and return its DataId.
+        """Upload a file to data-repository using an upload session and return its DataId.
 
         The file is split into sequential append operations. Each chunk is
         uploaded directly to the pre-signed URL returned by the API, then
         finished before the next append starts. The default chunk size is
-        2,000,000,000 bytes (2 GB), matching the direct upload limit.
+        2,000,000,000 bytes (2 GB).
         """
         path = Path(filepath)
         if chunk_size <= 0:

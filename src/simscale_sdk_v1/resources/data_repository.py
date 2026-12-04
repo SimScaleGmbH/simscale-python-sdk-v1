@@ -206,7 +206,12 @@ class DataRepository:
         original_file_name: str | None = None,
         content_type: str | None = None,
     ) -> models.DataId:
-        """Upload a new data object."""
+        """Upload a new data object.
+
+
+
+        Direct uploads support up to 1 MiB. Use an upload session for larger files.
+        """
         return self._client.request(
             "POST",
             "/data-repository/data",

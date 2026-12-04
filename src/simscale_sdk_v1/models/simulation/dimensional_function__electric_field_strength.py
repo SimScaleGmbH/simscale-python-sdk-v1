@@ -12,4 +12,4 @@ from simscale_sdk_v1.models.simulation.one_of__dimensional_function__electric_fi
 
 class DimensionalFunction_ElectricFieldStrength(SimScaleModel):
     value: OneOf_DimensionalFunction_ElectricFieldStrengthValue | None = Field(default=None)
-    unit: Literal["V/m", "V/in"]
+    unit: Literal["V/m", "V/in", "kV/cm"]
